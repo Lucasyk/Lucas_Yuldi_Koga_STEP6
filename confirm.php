@@ -52,11 +52,11 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
         </tr>
       </table>
       <!-- Hidden fields -->
-      <input type="hidden" name="name" value="<?php echo htmlspecialchars($_POST["name"]); ?>">
-      <input type="hidden" name="companyName" value="<?php echo htmlspecialchars($_POST["companyName"]); ?>">
-      <input type="hidden" name="email" value="<?php echo htmlspecialchars($_POST["email"]); ?>">
-      <input type="hidden" name="age" value="<?php echo htmlspecialchars($_POST["age"]); ?>">
-      <input type="hidden" name="message" value="<?php echo htmlspecialchars($_POST["message"]); ?>">
+      <input type="hidden" name="name" id="name" value="<?php echo htmlspecialchars($_POST["name"]); ?>">
+      <input type="hidden" name="companyName" id="companyName" value="<?php echo htmlspecialchars($_POST["companyName"]); ?>">
+      <input type="hidden" name="email" id="email" value="<?php echo htmlspecialchars($_POST["email"]); ?>">
+      <input type="hidden" name="age" id="age" value="<?php echo htmlspecialchars($_POST["age"]); ?>">
+      <input type="hidden" name="message" id="message" value="<?php echo htmlspecialchars($_POST["message"]); ?>">
       <div id="button-container">
         <input type="submit" name="submit" id="submitBtn" value="送信">
         <input type="button" onclick="history.back();" id="backBtn" value="戻る">
@@ -68,5 +68,4 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
 
   </footer>
 </body>
-
 </html>
