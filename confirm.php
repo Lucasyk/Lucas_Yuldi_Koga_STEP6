@@ -48,7 +48,7 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
         </tr>
         <tr>
           <th>お問い合わせ内容</th>
-          <td><textarea> <?php echo htmlspecialchars($_POST["message"]); ?></textarea></td>
+          <td> <?php echo htmlspecialchars($_POST["message"]); ?></td>
         </tr>
       </table>
       <!-- Hidden fields -->
